@@ -31,21 +31,16 @@ It is running today in a live online store.
 
 ### How a day works
 
-```mermaid
-flowchart LR
-  A[New order] --> B[Call queue]
-  B --> C[Fix items and address]
-  C --> D[Check the customer]
-  D --> E[Book the courier]
-  E --> F[Print and pack]
-  F --> G[Status updates itself]
-  G --> H[Reports]
-  I[Unfinished checkout] --> J[Call back] --> A
-```
+1. **Call.** New orders wait in a queue. Staff call one customer after another and save the result.
+2. **Fix.** Items, address or district can be changed; the delivery charge follows by itself.
+3. **Check.** The customer's delivery history shows the risk before anything is sent.
+4. **Send.** One order or many go to the courier together.
+5. **Pack.** Print the invoice and the parcel ID.
+6. **Follow.** Parcel status updates itself, and the reports show how the day went.
 
 ### Highlights
 
-| | |
+| Feature | What it does |
 |---|---|
 | 📞 **Call queue** | One customer at a time. Save the result and the next call appears |
 | 🛒 **Unfinished checkouts** | See who left half-way, call them and turn it into an order |
